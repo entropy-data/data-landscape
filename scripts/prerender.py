@@ -1017,7 +1017,7 @@ PAGE_HEAD_COMMON = """  <link rel="icon" href="/media/favicon.svg" type="image/s
   <link rel="preload" href="/fonts/inter-v12-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-v12-latin-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/dist/output.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="065b50da-d97b-4605-8f67-b3692d2d023e"></script>
+  <script>/* skip the 1280x1200 crawler (CN/SG, one page view, invented utm tags) */window.umamiConfig=Object.assign(window.umamiConfig||{},{beforeSend:function(t,p){return p&&p.screen==="1280x1200"?false:p}});</script><script defer src="https://cloud.umami.is/script.js" data-website-id="065b50da-d97b-4605-8f67-b3692d2d023e"></script>
   <script defer src="/js/umami-autotrack.js"></script>
   <style>
     .sr-only {
@@ -2068,7 +2068,7 @@ def redirect_page_html(target_path: str, label: str) -> str:
   <title>Moved to {esc(label)} | Data Landscape</title>
   <link rel="canonical" href="{html_attr(target)}"/>
   <meta http-equiv="refresh" content="0; url={html_attr(target_path)}">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="065b50da-d97b-4605-8f67-b3692d2d023e"></script>
+  <script>/* skip the 1280x1200 crawler (CN/SG, one page view, invented utm tags) */window.umamiConfig=Object.assign(window.umamiConfig||{{}},{{beforeSend:function(t,p){{return p&&p.screen==="1280x1200"?false:p}}}});</script><script defer src="https://cloud.umami.is/script.js" data-website-id="065b50da-d97b-4605-8f67-b3692d2d023e"></script>
   <script defer src="/js/umami-autotrack.js"></script>
 </head>
 <body>
