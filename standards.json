@@ -1406,7 +1406,7 @@
     "category": "Semantics",
     "highlight": true,
     "governance": "Apache Software Foundation (incubating) — donated by the OSI Initiative; 50+ organisations including Snowflake, Salesforce, dbt Labs, Databricks, Dremio",
-    "status": "Incubating at the ASF since July 2026; core spec 0.2.0 in draft, working groups very active",
+    "status": "Incubating at the ASF since July 2026; core spec 0.3.0 in draft (0.2.0 skipped), working groups very active",
     "judgement": "Assess",
     "judgementReason": "Emerging vendor-neutral semantic model exchange, now under ASF governance; promising, adoption early.",
     "description": [
@@ -1449,7 +1449,7 @@
     "fullName": "Apache Ossie Ontology Specification (incubating)",
     "category": "Semantics",
     "governance": "Apache Software Foundation (incubating) — part of Apache Ossie",
-    "status": "Draft (0.2.0.dev0); standalone mapping documents specified, parser and converter support still pending",
+    "status": "Draft (0.3.0.dev0); standalone mapping documents specified, parser and converter support still pending",
     "judgement": "Assess",
     "judgementReason": "Conceptual layer above Ossie semantic models; very early, watch whether tools adopt it.",
     "description": [
@@ -1459,7 +1459,7 @@
     "example": {
       "language": "yaml",
       "caption": "Value types extend built-in types; an entity type is identified by a relationship and verbalizes its links (from the flights example in the Ossie repo).",
-      "code": "version: 0.2.0.dev0\nname: Flights\ndescription: Ontology of flights into and out of airports.\nontology:\n- concept: DegreesLatitude\n  type: ValueType\n  extends: [ Decimal ]\n  requires: [ DegreesLatitude <= 90, DegreesLatitude >= -90 ]\n- concept: Airport\n  type: EntityType\n  identify_by: [ code ]\n  relationships:\n  - name: city\n    roles:\n    - concept: City\n    verbalizes:\n    - '{Airport} is located in {City}'\n    multiplicity: ManyToOne"
+      "code": "version: 0.3.0.dev0\nname: Flights\ndescription: Ontology of flights into and out of airports.\nontology:\n- concept: DegreesLatitude\n  type: ValueType\n  extends: [ Decimal ]\n  requires: [ DegreesLatitude <= 90, DegreesLatitude >= -90 ]\n- concept: Airport\n  type: EntityType\n  identify_by: [ code ]\n  relationships:\n  - name: city\n    roles:\n    - concept: City\n    verbalizes:\n    - '{Airport} is located in {City}'\n    multiplicity: ManyToOne"
     },
     "links": [
       {
