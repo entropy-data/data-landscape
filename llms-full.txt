@@ -1450,7 +1450,7 @@ Links:
 - URL: https://www.data-landscape.com/standards/ossie/
 - Category: Semantics
 - Governance: Apache Software Foundation (incubating) — donated by the OSI Initiative; 50+ organisations including Snowflake, Salesforce, dbt Labs, Databricks, Dremio
-- Status: Incubating at the ASF since July 2026; core spec 0.2.0 in draft, working groups very active
+- Status: Incubating at the ASF since July 2026; core spec 0.3.0 in draft (0.2.0 skipped), working groups very active
 - First released: 2025
 - Judgement: Assess — Emerging vendor-neutral semantic model exchange, now under ASF governance; promising, adoption early.
 
@@ -1497,7 +1497,7 @@ Links:
 - URL: https://www.data-landscape.com/standards/ossie-ontology/
 - Category: Semantics
 - Governance: Apache Software Foundation (incubating) — part of Apache Ossie
-- Status: Draft (0.2.0.dev0); standalone mapping documents specified, parser and converter support still pending
+- Status: Draft (0.3.0.dev0); standalone mapping documents specified, parser and converter support still pending
 - First released: 2026
 - Judgement: Assess — Conceptual layer above Ossie semantic models; very early, watch whether tools adopt it.
 
@@ -1508,7 +1508,7 @@ Separate mapping documents tie the fields of an Ossie semantic model to the conc
 Example — Value types extend built-in types; an entity type is identified by a relationship and verbalizes its links (from the flights example in the Ossie repo).
 
 ```yaml
-version: 0.2.0.dev0
+version: 0.3.0.dev0
 name: Flights
 description: Ontology of flights into and out of airports.
 ontology:
